@@ -1,0 +1,7 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application android:label="Venue Touch" android:allowBackup="false" android:theme="@android:style/Theme.Material.NoActionBar.Fullscreen">
+        <activity android:name=".PadActivity" android:exported="true" android:permission="android.permission.DUMP"
+            android:screenOrientation="reverseLandscape" android:excludeFromRecents="true"
+            android:taskAffinity="org.venuereader.pad" android:launchMode="singleTask"/>
+    </application>
+</manifest>

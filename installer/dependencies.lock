@@ -1,0 +1,4 @@
+all platform.zip df21339b9371fef9b19264404338dc686f59a88a1dce634b963da344909001d6 https://dl.google.com/android/repository/platform-tools_r37.0.3-darwin.zip
+android OpenDisplay-Android.apk 1847490b01ed75b12f43ce6894242dacd431ca9bc144a996c05a56a09728e64e https://github.com/peetzweg/opendisplay/releases/download/v1.37.1/OpenDisplay-Android.apk
+mac OpenDisplay.dmg 4c057bc0669d6d27d3c27fc13fe289279b8d4f5730b478c5d26545585bbd3b31 https://github.com/peetzweg/opendisplay/releases/download/v1.37.1/OpenDisplay.dmg
+mac python.tar.gz c6383b7e07bfda82bde259e716b1a66b57e794601bc883c4a60a14d5685fa995 https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.12.16%2B20261215-x86_64-apple-darwin-install_only_stripped.tar.gz

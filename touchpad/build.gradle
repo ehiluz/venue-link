@@ -1,0 +1,18 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'org.venuereader.pad'
+    compileSdk 35
+    buildToolsVersion '35.0.0'
+    defaultConfig {
+        applicationId 'org.venuereader.pad'
+        minSdk 22
+        targetSdk 22
+        versionCode 12
+        versionName '1.8'
+    }
+    buildFeatures { buildConfig true }
+    buildTypes { release { signingConfig signingConfigs.debug; debuggable false } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+    lint { disable 'ExpiredTargetSdkVersion' }
+}
+dependencies { testImplementation 'junit:junit:4.13.2' }

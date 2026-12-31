@@ -1,0 +1,15 @@
+{
+  "name": "Venue-Link",
+  "version": "2.8.1",
+  "apk": "venue-touch-1.8-candidate.apk",
+  "apk_sha256": "f839ece91515312d41b51441038bac4dc9ec377e4fa01031669a12d3bd1ba8ad",
+  "signer_sha256": "66bcf6bbfeba6d64e5f093348abb5302bea2321009f3dfc035a3649e22170183",
+  "target": "Dell Venue 8 7840 / Android 5.1 API 22 x86",
+  "components": {
+    "link": "2.8.1",
+    "touch_android": "1.8 candidate",
+    "touch_macos": "1.7",
+    "opendisplay": "1.37.1",
+    "python": "3.12.16 x86_64"
+  }
+}

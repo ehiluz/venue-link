@@ -1,0 +1,6 @@
+*.pdf binary
+*.epub binary
+*.cbz binary
+*.cbr binary
+*.cb7 binary
+*.bat -text
